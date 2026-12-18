@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 100vh;
+}
+.container div {
+    width: 150px;
+    height: 150px;
+}
+.do   { background-color: red; }
+.xanh { background-color: blue; }
+.tim  { background-color: purple; }
+.vang { background-color: yellow; }

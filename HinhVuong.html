@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hinhvuong {
+            width: 20px;
+            height: 20px;
+            margin: 5px;
+            display: inline-block;
+        }
+        .do {
+            background-color: red;
+        }
+        .xam {
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+    <p id="hinhvuong"></p>
+    <script>
+        for(let i =1; i<=6; i++){
+            let color = (i % 2 === 0) ? 'xam' : 'do';
+            for(let j=1; j<=11; j++){
+                document.write('<div class="hinhvuong ' + color + '"></div>');
+            }
+            document.write('<br>');
+        }
+    </script>
+</body>
+</html>
