@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 240px;
+            padding: 16px;
+            text-align: center;
+            word-break: break-word;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+        }
+        .card h2 {
+            font-size: 1.25em;
+            margin: 0 0 10px;
+        }
+        .card p {
+            margin: 5px 0;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Food Menu</h1>
+<div class="container" id="food-menu"></div>
+
+<script src="Menu.js"></script>
+</body>
+</html>
